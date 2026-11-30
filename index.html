@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b1b">
+  <meta name="description" content="KD — Kennedy Digital Space. Build, Learn, Innovate.">
+  <title>KD | Kennedy Digital Space</title>
+  <link rel="icon" href="images/kd-monogram.png" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-blue" aria-hidden="true"></div>
+  <div class="ambient ambient-purple" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="KD — Kennedy Digital Space home"><img class="brand-mark" src="images/kd-monogram.png" alt="KD logo"><span class="brand-name"><strong>KD</strong><small>KENNEDY DIGITAL SPACE</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="active" href="#home">⌂ <span>Home</span></a>
+        <a href="#about">♟ <span>About Me</span></a>
+        <a href="#skills">⚙ <span>Skills</span></a>
+        <a href="#projects">▣ <span>Projects</span></a>
+        <a href="#beyond-tech">✦ <span>Beyond</span></a>
+        <a href="#contact">✉ <span>Contact</span></a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><span class="sun">☼</span><span class="moon">☾</span><span class="theme-label">Theme</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container section-backdrop" id="home" data-backdrop="home">
+      <div class="backdrop-slides" aria-hidden="true">
+        <span class="backdrop-slide active"></span><span class="backdrop-slide"></span><span class="backdrop-slide"></span>
+      </div>
+      <div class="hero-copy">
+        <p class="hello">Hello, I'm</p>
+        <h1>ESSIEN <span>KENNEDY ENE</span></h1>
+        <p class="hero-brand">KD <i>•</i> KENNEDY DIGITAL SPACE</p>
+        <p class="hero-roles">I'm exploring <strong id="typed-role">web development</strong><span class="role-cursor" aria-hidden="true">|</span></p>
+        <p class="hero-intro">I’m building my skills in technology and creativity through learning, practice and personal projects.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore My Work <b>→</b></a><a class="btn btn-outline" href="#contact">Get In Touch</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-portrait-frame image-curve-a"><img src="images/home-portrait.jpg" alt="Portrait of Essien Kennedy Ene"></div>
+        <div class="hero-visual-caption"><span>EXPLORE</span><span>CREATE</span><span>INNOVATE</span></div>
+      </div>
+    </section>
+
+    <section class="about-section container section-backdrop" id="about" data-backdrop="about">
+      <div class="backdrop-slides" aria-hidden="true"><span class="backdrop-slide active"></span><span class="backdrop-slide"></span><span class="backdrop-slide"></span></div>
+      <div class="about-photo image-curve-b"><img src="images/about-photo.jpg" alt="Essien Kennedy outdoors"></div>
+      <div class="about-copy"><p class="eyebrow">KENNEDY'S DIGITAL SPACE</p><h2>About <span>Me</span></h2><p>I'm Essien Kennedy Ene, a Computer Science undergraduate at the University of Maiduguri, Nigeria, with a growing passion for technology, creativity and continuous learning.</p><p>My interest in technology goes beyond simply using digital tools. I enjoy understanding how things work, exploring new ideas and turning what I learn into practical projects. I'm particularly interested in Web Development, Data Analysis and Graphic Design, three areas that allow me to combine technical thinking, problem-solving and creativity.</p><p>My goal is to keep learning, keep creating and gradually grow into a skilled technology professional who can make meaningful contributions through innovation and practical problem-solving.</p><p class="about-meta">BUILD • LEARN • INNOVATE</p></div>
+    </section>
+
+    <section class="skills-section container" id="skills">
+      <div class="section-title"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My <span>Skills</span></h2><p>Explore each area, its learning tools and short code examples.</p></div>
+      <div class="skill-showcase-grid">
+        <article class="skill-showcase skill-web">
+          <div class="skill-visual"><div class="skill-slideshow" data-slideshow="web"><img class="skill-slide active" src="images/web-01.jpg" alt="Web development learning visual"><img class="skill-slide" src="images/web-02.jpg" alt="Code editor used for web development"><img class="skill-slide" src="images/web-03.jpg" alt="HTML, CSS and JavaScript overview"></div><span class="visual-tag">01 / WEB</span></div>
+          <div class="skill-detail"><div class="skill-heading"><span class="skill-icon" aria-label="Web development icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><div><h3>Web Development</h3><p>Building structured, responsive and interactive websites.</p></div></div>
+            <div class="skill-topics"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="code-sample"><div class="code-head"><span>HTML · Structure</span><button class="copy-code" type="button">Copy</button></div><pre><code>&lt;main&gt;
+  &lt;h1&gt;Welcome&lt;/h1&gt;
+  &lt;p&gt;My digital space&lt;/p&gt;
+  &lt;a href="#about"&gt;About me&lt;/a&gt;
+&lt;/main&gt;</code></pre></div>
+            <div class="code-sample"><div class="code-head"><span>CSS · Styling</span><button class="copy-code" type="button">Copy</button></div><pre><code>.card {
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: #101a36; color: white;
+}</code></pre></div>
+            <div class="code-sample"><div class="code-head"><span>JavaScript · Interaction</span><button class="copy-code" type="button">Copy</button></div><pre><code>const button = document.querySelector('button');
+button.addEventListener('click', () =&gt; {
+  const page = document.body;
+  page.classList.toggle('active');
+});</code></pre></div>
+          </div>
+        </article>
+
+        <article class="skill-showcase skill-data">
+          <div class="skill-visual"><div class="skill-slideshow" data-slideshow="data"><img class="skill-slide active" src="images/data-01.jpg" alt="Data analysis process"><img class="skill-slide" src="images/data-02.jpg" alt="Data dashboard example"><img class="skill-slide" src="images/data-03.jpg" alt="Data analysis tools"></div><span class="visual-tag">02 / DATA</span></div>
+          <div class="skill-detail"><div class="skill-heading"><span class="skill-icon" aria-label="Data analysis icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17M8 16v-4h3v4M14 16V8h3v8M19 16V5h2v11"/></svg></span><div><h3>Data Analysis</h3><p>Organising information and finding useful patterns.</p></div></div>
+            <div class="skill-topics"><span>Excel</span><span>SQL</span><span>Python</span></div>
+            <div class="code-sample"><div class="code-head"><span>Excel · Formula</span><button class="copy-code" type="button">Copy</button></div><pre><code>=SUM(B2:B10)
+=AVERAGE(B2:B10)
+=COUNT(B2:B10)
+=MAX(B2:B10)
+=MIN(B2:B10)</code></pre></div>
+            <div class="code-sample"><div class="code-head"><span>SQL · Query</span><button class="copy-code" type="button">Copy</button></div><pre><code>SELECT product, SUM(sales)
+FROM orders
+GROUP BY product
+ORDER BY SUM(sales) DESC
+LIMIT 5;</code></pre></div>
+            <div class="code-sample"><div class="code-head"><span>Python · Basic analysis</span><button class="copy-code" type="button">Copy</button></div><pre><code>import pandas as pd
+sales = pd.read_csv('sales.csv')
+print(sales.head())
+total = sales['amount'].sum()
+print(total)</code></pre></div>
+          </div>
+        </article>
+
+        <article class="skill-showcase skill-design">
+          <div class="skill-visual"><div class="skill-slideshow design-slideshow" data-slideshow="design"><img class="skill-slide active" src="images/design-canva.jpg" alt="Canva image blending design example"><img class="skill-slide" src="images/design-pixellab.jpg" alt="PixelLab workspace and tools guide"><img class="skill-slide" src="images/design-basics.jpg" alt="Basic graphic design typography composition"></div><span class="visual-tag">03 / DESIGN</span></div>
+          <div class="skill-detail"><div class="skill-heading"><span class="skill-icon" aria-label="Graphic design icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.5-3.3 1.8 1.8 0 0 1 1.4-3h.9A4 4 0 0 0 21 10.8C21 6.5 17 3 12 3Z"/><path d="M7.5 10h.01M10.5 7.5h.01M15 7.5h.01M17 10.5h.01"/></svg></span><div><h3>Graphic Design</h3><p>Learning to arrange text, colours and visual elements into clear, attractive designs.</p></div></div>
+            <div class="skill-topics"><span>Canva</span><span>PixelLab</span><span>Layout</span><span>Typography</span><span>Colour</span></div>
+            <div class="design-notes"><h4>Tools I'm exploring</h4><ul><li><strong>Canva:</strong> creating presentations, posters and social media designs.</li><li><strong>PixelLab:</strong> working with text, images and simple graphic compositions.</li><li><strong>Design basics:</strong> practising alignment, contrast, spacing and visual hierarchy.</li></ul><p>I'm continuing to build experience through practice and personal design exercises.</p></div>
+          </div>
+        </article>
+      </div>
+      <p class="image-note">Each area includes practical examples and supporting visuals as these skills continue to develop.</p>
+    </section>
+
+    <section class="projects-section" id="projects"><div class="container"><div class="section-title"><p class="eyebrow">WORK IN PROGRESS</p><h2>My <span>Projects</span></h2><p>A selection of practical areas I'm developing.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-curve-one"><div class="project-image project-preview project-preview-web"><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="9" y="12" width="54" height="42" rx="5"/><path d="M9 23h54M18 18h1M24 18h1M30 18h1M25 34l-7 6 7 6M47 34l7 6-7 6M40 31l-5 18"/></svg><span>WEB PROJECT</span></div><div class="project-content"><small>WEB DEVELOPMENT</small><h3>Student Registration &amp; Management Website</h3><p>A website project in development, exploring student registration and record management.</p><span class="project-link">IN DEVELOPMENT</span></div></article>
+        <article class="project-card project-curve-two"><div class="project-image project-preview project-preview-data"><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M12 59V13M12 59h50M21 49V37h9v12M37 49V25h9v24M53 49V17h6v32"/></svg><span>DATA PRACTICE</span></div><div class="project-content"><small>DATA ANALYSIS</small><h3>Excel Data Analysis Practice</h3><p>Building practical experience with data organisation, calculations and simple charts.</p><span class="project-link">LEARNING PROJECT</span></div></article>
+        <article class="project-card project-curve-three"><div class="project-image project-preview project-preview-design"><svg viewBox="0 0 72 72" aria-hidden="true"><path d="M36 10a26 26 0 1 0 0 52h4a6 6 0 0 0 4-10 5 5 0 0 1 4-8h2a12 12 0 0 0 12-12C62 19 50 10 36 10Z"/><path d="M20 34h.1M29 23h.1M43 22h.1M51 32h.1"/></svg><span>DESIGN PRACTICE</span></div><div class="project-content"><small>GRAPHIC DESIGN</small><h3>Visual Design Experiments</h3><p>A space for future design exercises, layouts and creative experiments.</p><span class="project-link">TO BE ADDED</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="beyond-section container" id="beyond-tech"><div class="section-title"><p class="eyebrow">OUTSIDE THE SCREEN</p><h2>Beyond <span>Technology</span></h2><p>Creativity, entertainment and the things I enjoy outside tech.</p></div>
+      <div class="interest-grid interest-grid-three">
+        <article class="interest-card"><div class="interest-image interest-visual interest-curve-a"><img src="images/gaming-photo.jpg" alt="Gaming collection featuring console and video games"></div><div class="interest-copy"><small>01 / PLAY</small><h3>Gaming</h3><p>I enjoy gaming, exploring different worlds and taking on new challenges.</p></div></article>
+        <article class="interest-card"><div class="interest-image interest-visual interest-curve-b"><img src="images/singing-photo.jpg" alt="Recording session in a music studio"></div><div class="interest-copy"><small>02 / MUSIC</small><h3>Singing</h3><p>Music is one of the ways I enjoy expressing myself and developing creativity.</p></div></article>
+        <article class="interest-card"><div class="interest-image interest-visual interest-curve-c"><img src="images/content-creation-photo.jpg" alt="Camera and drone equipment for content creation"></div><div class="interest-copy"><small>03 / CREATE</small><h3>Content Creation</h3><p>I enjoy exploring ideas and learning how to turn them into engaging digital content.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contact">
+      <div class="section-title"><p class="eyebrow">LET'S CONNECT</p><h2>Contact <span>Me</span></h2><p>For questions, ideas or project conversations, choose a contact channel below.</p></div>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:essienkennedy27@gmail.com"><span class="contact-icon email-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><strong>Email</strong><small>essienkennedy27@gmail.com</small></span></a>
+        <a class="contact-card" href="https://www.instagram.com/itzkenzedo/" target="_blank" rel="noopener"><span class="contact-icon instagram-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="17.5" cy="6.8" r="1"/></svg></span><span><strong>Instagram</strong><small>@itzkenzedo</small></span></a>
+        <a class="contact-card" href="https://www.facebook.com/share/14z992RAaNL/" target="_blank" rel="noopener"><span class="contact-icon facebook-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path d="M13.4 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.7v8Z" fill="#fff"/></svg></span><span><strong>Facebook</strong><small>Visit my profile</small></span></a>
+        <div class="contact-card contact-card-static"><span class="contact-icon whatsapp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 22l5.1-1.3A9.8 9.8 0 1 0 12 2.2Z" fill="#25D366"/><path d="M8.4 6.9c-.3-.2-.6-.2-.9-.2-.3 0-.7.1-1 .5-.3.4-1.2 1.3-1.2 3.1 0 1.8 1.3 3.6 1.5 3.9.2.3 2.5 4 6 5.3 2.9 1.1 3.5.9 4.1.8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.5.2-1.7-.1-.2-.4-.3-.8-.5l-2.6-1.2c-.3-.1-.6-.2-.8.2-.2.3-.9 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5-.1-.7-.1-.2-.8-1.9-1.1-2.6-.2-.6-.5-.6-.8-.6Z" fill="#fff"/></svg></span><span><strong>WhatsApp</strong><small>Contact details available on request</small></span></div>
+      </div>
+      <div class="cv-download"><a class="btn btn-primary" href="KENNEDY_Essien_CV.pdf" download>Download CV <b>↓</b></a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><a href="#home">KD</a><span>BUILD • LEARN • INNOVATE</span><small>© <span id="year"></span> Kennedy Digital Space.</small></div></footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
